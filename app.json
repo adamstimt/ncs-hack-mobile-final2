@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "HaqqiAI",
+    "slug": "haqqiai",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "haqqi",
+    "splash": {
+      "backgroundColor": "#0e5563"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.haqqi.ai",
+      "infoPlist": {
+        "NSCameraUsageDescription": "تُستخدم الكاميرا لمسح الوثائق القانونية.",
+        "NSMicrophoneUsageDescription": "يُستخدم الميكروفون للإدخال الصوتي.",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        }
+      }
+    },
+    "android": {
+      "package": "com.haqqi.ai",
+      "permissions": [
+        "INTERNET",
+        "CAMERA",
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS"
+      ],
+      "usesCleartextTraffic": true
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "تُستخدم الكاميرا لمسح الوثائق القانونية.",
+          "microphonePermission": "يُستخدم الميكروفون للإدخال الصوتي."
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ]
+  }
+}
